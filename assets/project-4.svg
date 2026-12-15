@@ -2,14 +2,14 @@
 <title id="label">Beacon Detector · Find recurring patterns in network traffic. Review flagged connections in a visual report.</title>
 <defs>
 <linearGradient id="paper" x1="0" y1="1" x2="1" y2="0">
-<stop stop-color="#180D16"/><stop offset=".49" stop-color="#30101F"/><stop offset="1" stop-color="#65122F"/></linearGradient>
-<linearGradient id="edge" x2="1" y2=".28"><stop stop-color="#FFE2DA"/><stop offset=".14" stop-color="#B25470"/><stop offset=".6" stop-color="#64243F"/><stop offset="1" stop-color="#C47089"/></linearGradient>
-<linearGradient id="line"><stop stop-color="#FFB8AD"/><stop offset=".45" stop-color="#ED4578"/><stop offset="1" stop-color="#4B263F"/></linearGradient>
-<linearGradient id="button" x2=".95" y2=".25"><stop stop-color="#9A0D3F"/><stop offset="1" stop-color="#CE174C"/></linearGradient>
-<linearGradient id="glass" x2=".85" y2="1"><stop stop-color="#C12A57"/><stop offset=".55" stop-color="#661735"/><stop offset="1" stop-color="#260E20"/></linearGradient>
-<radialGradient id="flare"><stop stop-color="#DD004C" stop-opacity=".92"/><stop offset=".58" stop-color="#B60044" stop-opacity=".41"/><stop offset="1" stop-color="#9A073E" stop-opacity="0"/></radialGradient>
-<radialGradient id="light"><stop stop-color="#FFF4DB"/><stop offset=".33" stop-color="#FF8D98" stop-opacity=".8"/><stop offset="1" stop-color="#FF587D" stop-opacity="0"/></radialGradient>
-<pattern id="mesh" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#F3A7B9" stroke-opacity=".085"/></pattern>
+<stop stop-color="#081322"/><stop offset=".49" stop-color="#0F2442"/><stop offset="1" stop-color="#133E65"/></linearGradient>
+<linearGradient id="edge" x2="1" y2=".28"><stop stop-color="#EFFAFF"/><stop offset=".14" stop-color="#3E91BA"/><stop offset=".6" stop-color="#255574"/><stop offset="1" stop-color="#3E91BA"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#C6F4FF"/><stop offset=".45" stop-color="#28D5F0"/><stop offset="1" stop-color="#255574"/></linearGradient>
+<linearGradient id="button" x2=".95" y2=".25"><stop stop-color="#08445E"/><stop offset="1" stop-color="#116996"/></linearGradient>
+<linearGradient id="glass" x2=".85" y2="1"><stop stop-color="#28D5F0"/><stop offset=".55" stop-color="#133E65"/><stop offset="1" stop-color="#0F2442"/></linearGradient>
+<radialGradient id="flare"><stop stop-color="#078CB3" stop-opacity=".92"/><stop offset=".58" stop-color="#116996" stop-opacity=".41"/><stop offset="1" stop-color="#08445E" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#EFFAFF"/><stop offset=".33" stop-color="#7CEBFF" stop-opacity=".8"/><stop offset="1" stop-color="#28D5F0" stop-opacity="0"/></radialGradient>
+<pattern id="mesh" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#C6F4FF" stroke-opacity=".085"/></pattern>
 <style>
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-42px,12px)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
@@ -30,51 +30,51 @@
 <rect x="0" y="0" width="1200" height="410" rx="0" fill="url(#mesh)" stroke="none" stroke-width="1.5" />
 </g>
 <rect x="1" y="1" width="1198" height="408" rx="22" fill="none" stroke="url(#edge)" stroke-width="2" />
-<text x="47" y="55" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >04   NETWORK SECURITY   /   TRAFFIC ANALYSIS</text>
-<text x="47" y="133" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="74" font-weight="700" letter-spacing="-3.1" text-anchor="start" >Beacon Detector</text>
-<text x="47" y="183" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="29" font-weight="400" letter-spacing="0" text-anchor="start" >Find recurring patterns in network traffic.</text>
-<text x="47" y="218" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="29" font-weight="400" letter-spacing="0" text-anchor="start" >Review flagged connections in a visual report.</text>
+<text x="47" y="55" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >04   NETWORK SECURITY   /   TRAFFIC ANALYSIS</text>
+<text x="47" y="133" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="74" font-weight="700" letter-spacing="-3.1" text-anchor="start" >Beacon Detector</text>
+<text x="47" y="183" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="29" font-weight="400" letter-spacing="0" text-anchor="start" >Find recurring patterns in network traffic.</text>
+<text x="47" y="218" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="29" font-weight="400" letter-spacing="0" text-anchor="start" >Review flagged connections in a visual report.</text>
 <rect x="47" y="245" width="690" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M47 246h690" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<path d="M47 246h690" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="247" cy="246" r="11" fill="url(#light)" /><circle cx="247" cy="246" r="3.5" fill="#FFF5EF" /></g>
-<text x="47" y="302" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >PCAP</text>
-<text x="47" y="332" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >traffic data</text>
-<text x="284" y="302" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >Timing</text>
-<text x="284" y="332" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >analysis</text>
-<text x="521" y="302" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >4</text>
-<text x="521" y="332" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >report formats</text>
-<rect x="47" y="354" width="104" height="42" rx="15" fill="#481426" stroke="#9C4060" stroke-width="1.5" />
-<text x="99.0" y="382" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >Python</text>
-<rect x="162" y="354" width="104" height="42" rx="15" fill="#481426" stroke="#9C4060" stroke-width="1.5" />
-<text x="214.0" y="382" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >Plotly</text>
-<rect x="277" y="354" width="80" height="42" rx="15" fill="#481426" stroke="#9C4060" stroke-width="1.5" />
-<text x="317.0" y="382" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >JSON</text>
-<rect x="368" y="354" width="68" height="42" rx="15" fill="#481426" stroke="#9C4060" stroke-width="1.5" />
-<text x="402.0" y="382" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >CSV</text>
+<circle cx="247" cy="246" r="11" fill="url(#light)" /><circle cx="247" cy="246" r="3.5" fill="#EFFAFF" /></g>
+<text x="47" y="302" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >PCAP</text>
+<text x="47" y="332" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >traffic data</text>
+<text x="284" y="302" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >Timing</text>
+<text x="284" y="332" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >analysis</text>
+<text x="521" y="302" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="45" font-weight="700" letter-spacing="-1.9" text-anchor="start" >4</text>
+<text x="521" y="332" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >report formats</text>
+<rect x="47" y="354" width="104" height="42" rx="15" fill="#133E65" stroke="#3E91BA" stroke-width="1.5" />
+<text x="99.0" y="382" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >Python</text>
+<rect x="162" y="354" width="104" height="42" rx="15" fill="#133E65" stroke="#3E91BA" stroke-width="1.5" />
+<text x="214.0" y="382" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >Plotly</text>
+<rect x="277" y="354" width="80" height="42" rx="15" fill="#133E65" stroke="#3E91BA" stroke-width="1.5" />
+<text x="317.0" y="382" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >JSON</text>
+<rect x="368" y="354" width="68" height="42" rx="15" fill="#133E65" stroke="#3E91BA" stroke-width="1.5" />
+<text x="402.0" y="382" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >CSV</text>
 <g transform="translate(963 205) scale(1.05)" >
 <g transform="" class="float">
-<circle cx="0" cy="0" r="146" fill="none" stroke="#FFC1C8" opacity="0.17" stroke-width="1.5"/><circle cx="0" cy="0" r="122" fill="none" stroke="#FFC1C8" opacity="0.19" stroke-width="1.5"/><g transform="" class="spin">
-<path transform="translate(146 0) scale(1)" fill="#FFF5EF" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12Z"/><circle cx="-146" cy="0" r="11" fill="url(#light)" /><circle cx="-146" cy="0" r="3.5" fill="#FFF5EF" /><circle cx="0" cy="-146" r="11" fill="url(#light)" /><circle cx="0" cy="-146" r="3.5" fill="#FFF5EF" /></g>
-<circle cx="0" cy="0" r="44" fill="none" stroke="#FFC1C8" opacity="0.4" stroke-width="1.5"/><circle cx="0" cy="0" r="85" fill="none" stroke="#FFC1C8" opacity="0.4" stroke-width="1.5"/><circle cx="0" cy="0" r="124" fill="none" stroke="#FFC1C8" opacity="0.4" stroke-width="1.5"/><path d="M-137 0H137M0 -137V137" fill="none" stroke="#FFD0D9" stroke-width="1" stroke-linecap="round" opacity=".4"/>
+<circle cx="0" cy="0" r="146" fill="none" stroke="#C6F4FF" opacity="0.17" stroke-width="1.5"/><circle cx="0" cy="0" r="122" fill="none" stroke="#C6F4FF" opacity="0.19" stroke-width="1.5"/><g transform="" class="spin">
+<path transform="translate(146 0) scale(1)" fill="#EFFAFF" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12Z"/><circle cx="-146" cy="0" r="11" fill="url(#light)" /><circle cx="-146" cy="0" r="3.5" fill="#EFFAFF" /><circle cx="0" cy="-146" r="11" fill="url(#light)" /><circle cx="0" cy="-146" r="3.5" fill="#EFFAFF" /></g>
+<circle cx="0" cy="0" r="44" fill="none" stroke="#C6F4FF" opacity="0.4" stroke-width="1.5"/><circle cx="0" cy="0" r="85" fill="none" stroke="#C6F4FF" opacity="0.4" stroke-width="1.5"/><circle cx="0" cy="0" r="124" fill="none" stroke="#C6F4FF" opacity="0.4" stroke-width="1.5"/><path d="M-137 0H137M0 -137V137" fill="none" stroke="#C6F4FF" stroke-width="1" stroke-linecap="round" opacity=".4"/>
 <g transform="" class="spin">
-<path d="M0 0L-64 -106A124 124 0 0 1 79 -95Z" fill="url(#glass)" opacity=".72"/><path d="M0 0L79 -95" fill="none" stroke="#FFF5EF" stroke-width="2.5" stroke-linecap="round" />
+<path d="M0 0L-64 -106A124 124 0 0 1 79 -95Z" fill="url(#glass)" opacity=".72"/><path d="M0 0L79 -95" fill="none" stroke="#EFFAFF" stroke-width="2.5" stroke-linecap="round" />
 </g>
-<path d="M-161 18H-96L-74 -23L-53 46L-22 -69L6 31L26 0L46 18H159" fill="none" stroke="#FFD0D9" stroke-width="4" stroke-linecap="round" />
+<path d="M-161 18H-96L-74 -23L-53 46L-22 -69L6 31L26 0L46 18H159" fill="none" stroke="#C6F4FF" stroke-width="4" stroke-linecap="round" />
 <g transform="" class="pulse">
-<circle cx="49" cy="-76" r="11" fill="url(#light)" /><circle cx="49" cy="-76" r="3.5" fill="#FFF5EF" /><circle cx="49" cy="-76" r="12" fill="none" stroke="#FFC1C8" opacity="0.8" stroke-width="1.5"/></g>
+<circle cx="49" cy="-76" r="11" fill="url(#light)" /><circle cx="49" cy="-76" r="3.5" fill="#EFFAFF" /><circle cx="49" cy="-76" r="12" fill="none" stroke="#C6F4FF" opacity="0.8" stroke-width="1.5"/></g>
 <g transform="" class="pulse">
-<circle cx="-80" cy="72" r="11" fill="url(#light)" /><circle cx="-80" cy="72" r="3.5" fill="#FFF5EF" /><circle cx="-80" cy="72" r="12" fill="none" stroke="#FFC1C8" opacity="0.8" stroke-width="1.5"/></g>
+<circle cx="-80" cy="72" r="11" fill="url(#light)" /><circle cx="-80" cy="72" r="3.5" fill="#EFFAFF" /><circle cx="-80" cy="72" r="12" fill="none" stroke="#C6F4FF" opacity="0.8" stroke-width="1.5"/></g>
 <g transform="" class="pulse">
-<circle cx="85" cy="18" r="11" fill="url(#light)" /><circle cx="85" cy="18" r="3.5" fill="#FFF5EF" /><circle cx="85" cy="18" r="12" fill="none" stroke="#FFC1C8" opacity="0.8" stroke-width="1.5"/></g>
+<circle cx="85" cy="18" r="11" fill="url(#light)" /><circle cx="85" cy="18" r="3.5" fill="#EFFAFF" /><circle cx="85" cy="18" r="12" fill="none" stroke="#C6F4FF" opacity="0.8" stroke-width="1.5"/></g>
 </g>
 </g>
 <g transform="translate(390.0 423)" >
-<rect x="0" y="0" width="420" height="54" rx="6" fill="#281021" stroke="none" stroke-width="1.5" />
+<rect x="0" y="0" width="420" height="54" rx="6" fill="#0F2442" stroke="none" stroke-width="1.5" />
 <rect x="216" y="0" width="204" height="54" rx="5" fill="url(#button)" stroke="none" stroke-width="1.5" />
 <g transform="translate(17 11) scale(1.3)" >
-<path fill="#FFF3EE" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.92-1.36-3.92-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.38.97.1-.75.4-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.3 1.2-3.12-.12-.3-.52-1.49.12-3.08 0 0 .98-.32 3.2 1.19 1.85-.52 3.85-.52 5.8 0 2.22-1.51 3.2-1.19 3.2-1.19.64 1.59.24 2.78.12 3.08.74.82 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></g>
-<text x="61" y="35" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" letter-spacing="1.4" text-anchor="start" >REPOSITORY</text>
-<text x="318" y="35" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="middle" >beacon_detector</text>
+<path fill="#EFFAFF" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.79-.25.79-.56v-2.16c-3.24.7-3.92-1.36-3.92-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.38.97.1-.75.4-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.3 1.2-3.12-.12-.3-.52-1.49.12-3.08 0 0 .98-.32 3.2 1.19 1.85-.52 3.85-.52 5.8 0 2.22-1.51 3.2-1.19 3.2-1.19.64 1.59.24 2.78.12 3.08.74.82 1.2 1.85 1.2 3.12 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></g>
+<text x="61" y="35" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" letter-spacing="1.4" text-anchor="start" >REPOSITORY</text>
+<text x="318" y="35" fill="#EFFAFF" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="0" text-anchor="middle" >beacon_detector</text>
 </g>
 </svg>

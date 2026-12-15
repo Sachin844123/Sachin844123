@@ -8,7 +8,7 @@ from urllib.request import urlopen
 
 SOURCE = "https://github.com/users/Sachin844123/contributions"
 TARGET = Path(__file__).resolve().parents[1] / "assets" / "contributions.svg"
-COLORS = ["#4A2235", "#912747", "#D41251", "#FF6B8B", "#FFE1DF"]
+COLORS = ["#193451", "#15597B", "#078CB3", "#28D5F0", "#C6F4FF"]
 
 
 class Calendar(HTMLParser):
@@ -70,23 +70,23 @@ def render(days, mobile=False):
     out = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="summary">
   <title id="summary">{total:,} contributions across {active} days, {span}.</title>
   <defs>
-    <linearGradient id="wine" x2=".9" y2="1"><stop stop-color="#631531"/><stop offset=".6" stop-color="#300F20"/><stop offset="1" stop-color="#1B0D1A"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#CF034A" stop-opacity=".7"/><stop offset="1" stop-color="#A31846" stop-opacity="0"/></radialGradient>
+    <linearGradient id="navy" x2=".9" y2="1"><stop stop-color="#133E65"/><stop offset=".6" stop-color="#0F2442"/><stop offset="1" stop-color="#081322"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#078CB3" stop-opacity=".7"/><stop offset="1" stop-color="#08445E" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="1" y="1" width="{w-2}" height="{h-2}" fill="url(#wine)" rx="20" stroke="#9D4763" stroke-width="2"/>
+  <rect x="1" y="1" width="{w-2}" height="{h-2}" fill="url(#navy)" rx="20" stroke="#3E91BA" stroke-width="2"/>
   <ellipse cx="{w*.73}" cy="90" rx="{w*.38}" ry="205" fill="url(#glow)"/>
 """]
 
-    def label(x, y, value, size, color="#FFBDCA", kind="monospace", weight=500):
+    def label(x, y, value, size, color="#C6F4FF", kind="monospace", weight=500):
         out.append(f'<text x="{x}" y="{y}" font-family="{kind}" font-size="{size}" font-weight="{weight}" fill="{color}">{escape(str(value))}</text>')
 
     label(26 if mobile else 43, 45 if mobile else 63, "GITHUB  /  CONTRIBUTIONS", 19, weight=700)
-    label(26 if mobile else 43, 92 if mobile else 116, span, 30 if mobile else 31, "#FFF2EF", "Georgia,serif", 700)
+    label(26 if mobile else 43, 92 if mobile else 116, span, 30 if mobile else 31, "#EFFAFF", "Georgia,serif", 700)
     for j, (caption, number) in enumerate([("TOTAL", f"{total:,}"), ("DAYS ACTIVE", active),
                                            ("BEST STREAK", f"{best} days"), ("PEAK DAY", peak)]):
         x = (26 + 154*j) if mobile else (514 + 165*j)
-        label(x, 159 if mobile else 64, caption, 18, "#FFD0DB")
-        label(x, 203 if mobile else 116, number, 35 if mobile else 44, "#FFF5ED", "Georgia,serif", 700)
+        label(x, 159 if mobile else 64, caption, 18, "#C6F4FF")
+        label(x, 203 if mobile else 116, number, 35 if mobile else 44, "#EFFAFF", "Georgia,serif", 700)
     for i, (day, level, _) in enumerate(days, left):
         col, row = divmod(i, 7)
         x, y = x0 + col * step, y0 + row * step
@@ -104,7 +104,7 @@ def render(days, mobile=False):
     label(193 if mobile else 913, 398 if mobile else 401, "Less", 19)
     label(405 if mobile else 1102, 398 if mobile else 401, "More", 19)
     label(26 if mobile else 42, 461 if mobile else 401,
-          f"Peak activity  /  {peak} contributions on {peak_date:%d %b %Y}", 20, "#FFDBDD")
+          f"Peak activity  /  {peak} contributions on {peak_date:%d %b %Y}", 20, "#C6F4FF")
     return "\n".join(out + ["</svg>", ""])
 
 

@@ -2,12 +2,12 @@
 <title id="label">Cybersecurity skills, tools, systems and development technologies</title>
 <defs>
 <linearGradient id="paper" x1="0" y1="1" x2="1" y2="0">
-<stop stop-color="#180D16"/><stop offset=".49" stop-color="#30101F"/><stop offset="1" stop-color="#65122F"/></linearGradient>
-<linearGradient id="tile" x2=".85" y2="1"><stop stop-color="#51172C"/><stop offset="1" stop-color="#210D1A"/></linearGradient>
-<linearGradient id="edge" x2="1" y2=".28"><stop stop-color="#FFE2DA"/><stop offset=".14" stop-color="#B25470"/><stop offset=".6" stop-color="#64243F"/><stop offset="1" stop-color="#C47089"/></linearGradient>
-<linearGradient id="line"><stop stop-color="#FFB8AD"/><stop offset=".45" stop-color="#ED4578"/><stop offset="1" stop-color="#4B263F"/></linearGradient>
-<radialGradient id="flare"><stop stop-color="#DD004C" stop-opacity=".92"/><stop offset=".58" stop-color="#B60044" stop-opacity=".41"/><stop offset="1" stop-color="#9A073E" stop-opacity="0"/></radialGradient>
-<radialGradient id="light"><stop stop-color="#FFF4DB"/><stop offset=".33" stop-color="#FF8D98" stop-opacity=".8"/><stop offset="1" stop-color="#FF587D" stop-opacity="0"/></radialGradient>
+<stop stop-color="#081322"/><stop offset=".49" stop-color="#0F2442"/><stop offset="1" stop-color="#133E65"/></linearGradient>
+<linearGradient id="tile" x2=".85" y2="1"><stop stop-color="#133E65"/><stop offset="1" stop-color="#081322"/></linearGradient>
+<linearGradient id="edge" x2="1" y2=".28"><stop stop-color="#EFFAFF"/><stop offset=".14" stop-color="#3E91BA"/><stop offset=".6" stop-color="#255574"/><stop offset="1" stop-color="#3E91BA"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#C6F4FF"/><stop offset=".45" stop-color="#28D5F0"/><stop offset="1" stop-color="#255574"/></linearGradient>
+<radialGradient id="flare"><stop stop-color="#078CB3" stop-opacity=".92"/><stop offset=".58" stop-color="#116996" stop-opacity=".41"/><stop offset="1" stop-color="#08445E" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#EFFAFF"/><stop offset=".33" stop-color="#7CEBFF" stop-opacity=".8"/><stop offset="1" stop-color="#28D5F0" stop-opacity="0"/></radialGradient>
 <style>
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-42px,12px)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
@@ -27,74 +27,74 @@
 <ellipse cx="996.0" cy="181.56" rx="624.0" ry="993.24" fill="url(#flare)" opacity="0.57"/></g>
 </g>
 <rect x="1" y="1" width="1198" height="1066" rx="22" fill="none" stroke="url(#edge)" stroke-width="2" />
-<rect x="27" y="27" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="48" y="81" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >01</text>
-<text x="95" y="84" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Ethical hacking</text>
-<text x="49" y="140" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Authorized labs · CTFs</text>
-<text x="49" y="181" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Security assessments · Reporting</text>
-<rect x="609" y="27" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="630" y="81" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >02</text>
-<text x="677" y="84" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Security tools</text>
-<text x="631" y="140" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Burp Suite · Wireshark</text>
-<text x="631" y="181" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Nmap · OpenVAS</text>
-<rect x="27" y="233" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="48" y="287" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >03</text>
-<text x="95" y="290" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Application security</text>
-<text x="49" y="346" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >OWASP Top 10 · API security</text>
-<text x="49" y="387" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Authentication · Access control</text>
-<rect x="609" y="233" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="630" y="287" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >04</text>
-<text x="677" y="290" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Network defense</text>
-<text x="631" y="346" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Traffic analysis · IDS/IPS</text>
-<text x="631" y="387" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Firewalls · VPNs · Wireshark</text>
-<rect x="27" y="439" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="48" y="493" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >05</text>
-<text x="95" y="496" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Forensics &amp; response</text>
-<text x="49" y="552" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Digital forensics · SIEM basics</text>
-<text x="49" y="593" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Incident timelines · MITRE ATT&amp;CK</text>
-<rect x="609" y="439" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="630" y="493" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >06</text>
-<text x="677" y="496" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Security fundamentals</text>
-<text x="631" y="552" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Threat modeling · Cryptography</text>
-<text x="631" y="593" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >AES · Diffie–Hellman</text>
-<rect x="27" y="645" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="48" y="699" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >07</text>
-<text x="95" y="702" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Systems &amp; networks</text>
-<text x="49" y="758" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Kali Linux · Ubuntu · Windows</text>
-<text x="49" y="799" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >TCP/IP · DNS · HTTP · HTTPS</text>
-<rect x="609" y="645" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="630" y="699" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >08</text>
-<text x="677" y="702" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Languages &amp; scripting</text>
-<text x="631" y="758" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Python · Bash · JavaScript</text>
-<text x="631" y="799" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Java · C/C++ · SQL</text>
-<rect x="27" y="851" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="48" y="905" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >09</text>
-<text x="95" y="908" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Web technologies</text>
-<text x="49" y="964" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >MERN stack · MongoDB, Express, React, Node.js</text>
-<text x="49" y="1005" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >HTML · CSS · FastAPI · REST APIs</text>
-<rect x="609" y="851" width="563" height="187" rx="13" fill="url(#tile)" stroke="#A3536C" stroke-width="1.5" />
-<text x="630" y="905" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >10</text>
-<text x="677" y="908" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Databases</text>
-<text x="631" y="964" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >SQL · PostgreSQL, MySQL, SQLite</text>
-<text x="631" y="1005" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >NoSQL · MongoDB, Firestore</text>
+<rect x="27" y="27" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="48" y="81" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >01</text>
+<text x="95" y="84" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Ethical hacking</text>
+<text x="49" y="140" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Authorized labs · CTFs</text>
+<text x="49" y="181" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Security assessments · Reporting</text>
+<rect x="609" y="27" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="630" y="81" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >02</text>
+<text x="677" y="84" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Security tools</text>
+<text x="631" y="140" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Burp Suite · Wireshark</text>
+<text x="631" y="181" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Nmap · OpenVAS</text>
+<rect x="27" y="233" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="48" y="287" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >03</text>
+<text x="95" y="290" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Application security</text>
+<text x="49" y="346" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >OWASP Top 10 · API security</text>
+<text x="49" y="387" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Authentication · Access control</text>
+<rect x="609" y="233" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="630" y="287" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >04</text>
+<text x="677" y="290" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Network defense</text>
+<text x="631" y="346" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Traffic analysis · IDS/IPS</text>
+<text x="631" y="387" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Firewalls · VPNs · Wireshark</text>
+<rect x="27" y="439" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="48" y="493" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >05</text>
+<text x="95" y="496" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Forensics &amp; response</text>
+<text x="49" y="552" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Digital forensics · SIEM basics</text>
+<text x="49" y="593" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Incident timelines · MITRE ATT&amp;CK</text>
+<rect x="609" y="439" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="630" y="493" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >06</text>
+<text x="677" y="496" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Security fundamentals</text>
+<text x="631" y="552" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Threat modeling · Cryptography</text>
+<text x="631" y="593" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >AES · Diffie–Hellman</text>
+<rect x="27" y="645" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="48" y="699" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >07</text>
+<text x="95" y="702" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Systems &amp; networks</text>
+<text x="49" y="758" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Kali Linux · Ubuntu · Windows</text>
+<text x="49" y="799" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >TCP/IP · DNS · HTTP · HTTPS</text>
+<rect x="609" y="645" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="630" y="699" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >08</text>
+<text x="677" y="702" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Languages &amp; scripting</text>
+<text x="631" y="758" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Python · Bash · JavaScript</text>
+<text x="631" y="799" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >Java · C/C++ · SQL</text>
+<rect x="27" y="851" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="48" y="905" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >09</text>
+<text x="95" y="908" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Web technologies</text>
+<text x="49" y="964" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start" >MERN stack · MongoDB, Express, React, Node.js</text>
+<text x="49" y="1005" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >HTML · CSS · FastAPI · REST APIs</text>
+<rect x="609" y="851" width="563" height="187" rx="13" fill="url(#tile)" stroke="#3E91BA" stroke-width="1.5" />
+<text x="630" y="905" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >10</text>
+<text x="677" y="908" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" letter-spacing="-1.5" text-anchor="start" >Databases</text>
+<text x="631" y="964" fill="#EFFAFF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >SQL · PostgreSQL, MySQL, SQLite</text>
+<text x="631" y="1005" fill="#C6F4FF" font-family="'Segoe UI',Arial,sans-serif" font-size="25" font-weight="400" letter-spacing="0" text-anchor="start" >NoSQL · MongoDB, Firestore</text>
 <rect x="31" y="222" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M31 223h1138" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<path d="M31 223h1138" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="361" cy="223" r="11" fill="url(#light)" /><circle cx="361" cy="223" r="3.5" fill="#FFF5EF" /></g>
-<rect x="594" y="217" width="12" height="12" rx="1" fill="#77213D" stroke="#FF9AB2" stroke-width="2" transform="rotate(45 600 223)"/>
-<circle cx="600" cy="223" r="11" fill="url(#light)" /><circle cx="600" cy="223" r="3.5" fill="#FFF5EF" /><rect x="31" y="428" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M31 429h1138" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<circle cx="361" cy="223" r="11" fill="url(#light)" /><circle cx="361" cy="223" r="3.5" fill="#EFFAFF" /></g>
+<rect x="594" y="217" width="12" height="12" rx="1" fill="#08445E" stroke="#7CEBFF" stroke-width="2" transform="rotate(45 600 223)"/>
+<circle cx="600" cy="223" r="11" fill="url(#light)" /><circle cx="600" cy="223" r="3.5" fill="#EFFAFF" /><rect x="31" y="428" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
+<path d="M31 429h1138" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="361" cy="429" r="11" fill="url(#light)" /><circle cx="361" cy="429" r="3.5" fill="#FFF5EF" /></g>
-<rect x="594" y="423" width="12" height="12" rx="1" fill="#77213D" stroke="#FF9AB2" stroke-width="2" transform="rotate(45 600 429)"/>
-<circle cx="600" cy="429" r="11" fill="url(#light)" /><circle cx="600" cy="429" r="3.5" fill="#FFF5EF" /><rect x="31" y="634" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M31 635h1138" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<circle cx="361" cy="429" r="11" fill="url(#light)" /><circle cx="361" cy="429" r="3.5" fill="#EFFAFF" /></g>
+<rect x="594" y="423" width="12" height="12" rx="1" fill="#08445E" stroke="#7CEBFF" stroke-width="2" transform="rotate(45 600 429)"/>
+<circle cx="600" cy="429" r="11" fill="url(#light)" /><circle cx="600" cy="429" r="3.5" fill="#EFFAFF" /><rect x="31" y="634" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
+<path d="M31 635h1138" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="361" cy="635" r="11" fill="url(#light)" /><circle cx="361" cy="635" r="3.5" fill="#FFF5EF" /></g>
-<rect x="594" y="629" width="12" height="12" rx="1" fill="#77213D" stroke="#FF9AB2" stroke-width="2" transform="rotate(45 600 635)"/>
-<circle cx="600" cy="635" r="11" fill="url(#light)" /><circle cx="600" cy="635" r="3.5" fill="#FFF5EF" /><rect x="31" y="840" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M31 841h1138" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<circle cx="361" cy="635" r="11" fill="url(#light)" /><circle cx="361" cy="635" r="3.5" fill="#EFFAFF" /></g>
+<rect x="594" y="629" width="12" height="12" rx="1" fill="#08445E" stroke="#7CEBFF" stroke-width="2" transform="rotate(45 600 635)"/>
+<circle cx="600" cy="635" r="11" fill="url(#light)" /><circle cx="600" cy="635" r="3.5" fill="#EFFAFF" /><rect x="31" y="840" width="1138" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
+<path d="M31 841h1138" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="361" cy="841" r="11" fill="url(#light)" /><circle cx="361" cy="841" r="3.5" fill="#FFF5EF" /></g>
-<rect x="594" y="835" width="12" height="12" rx="1" fill="#77213D" stroke="#FF9AB2" stroke-width="2" transform="rotate(45 600 841)"/>
-<circle cx="600" cy="841" r="11" fill="url(#light)" /><circle cx="600" cy="841" r="3.5" fill="#FFF5EF" /></svg>
+<circle cx="361" cy="841" r="11" fill="url(#light)" /><circle cx="361" cy="841" r="3.5" fill="#EFFAFF" /></g>
+<rect x="594" y="835" width="12" height="12" rx="1" fill="#08445E" stroke="#7CEBFF" stroke-width="2" transform="rotate(45 600 841)"/>
+<circle cx="600" cy="841" r="11" fill="url(#light)" /><circle cx="600" cy="841" r="3.5" fill="#EFFAFF" /></svg>

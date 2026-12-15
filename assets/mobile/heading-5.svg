@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="132" viewBox="0 0 660 132" role="img" aria-labelledby="label">
 <title id="label">A year on GitHub.</title>
 <defs>
-<linearGradient id="line"><stop stop-color="#FFB8AD"/><stop offset=".45" stop-color="#ED4578"/><stop offset="1" stop-color="#4B263F"/></linearGradient>
-<radialGradient id="light"><stop stop-color="#FFF4DB"/><stop offset=".33" stop-color="#FF8D98" stop-opacity=".8"/><stop offset="1" stop-color="#FF587D" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#C6F4FF"/><stop offset=".45" stop-color="#28D5F0"/><stop offset="1" stop-color="#255574"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#EFFAFF"/><stop offset=".33" stop-color="#7CEBFF" stop-opacity=".8"/><stop offset="1" stop-color="#28D5F0" stop-opacity="0"/></radialGradient>
 <style>
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-42px,12px)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
@@ -15,11 +15,11 @@
 .spin{animation:spin 40s linear infinite}}
 </style>
 </defs>
-<rect x="0" y="0" width="660" height="132" rx="14" fill="#100F1A" stroke="none" stroke-width="1.5" />
-<text x="20" y="39" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="1.4" text-anchor="start" >05  COMMIT LOG</text>
-<text x="20" y="97" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="46" font-weight="700" letter-spacing="-1.9" text-anchor="start" >A year on GitHub.</text>
+<rect x="0" y="0" width="660" height="132" rx="14" fill="#07101D" stroke="none" stroke-width="1.5" />
+<text x="20" y="39" fill="#7CEBFF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="1.4" text-anchor="start" >05  COMMIT LOG</text>
+<text x="20" y="97" fill="#EFFAFF" font-family="Georgia,'Times New Roman',serif" font-size="46" font-weight="700" letter-spacing="-1.9" text-anchor="start" >A year on GitHub.</text>
 <rect x="20" y="117" width="620" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
-<path d="M20 118h620" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
+<path d="M20 118h620" fill="none" stroke="#EFFAFF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>
 <g transform="" class="pulse">
-<circle cx="199" cy="118" r="11" fill="url(#light)" /><circle cx="199" cy="118" r="3.5" fill="#FFF5EF" /></g>
+<circle cx="199" cy="118" r="11" fill="url(#light)" /><circle cx="199" cy="118" r="3.5" fill="#EFFAFF" /></g>
 </svg>
