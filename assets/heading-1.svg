@@ -17,7 +17,7 @@
 </defs>
 <rect x="0" y="0" width="1200" height="144" rx="14" fill="#100F1A" stroke="none" stroke-width="1.5" />
 <text x="30" y="39" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="1.4" text-anchor="start" >01  ABOUT</text>
-<text x="1170" y="43" fill="#E4B3C2" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="end" >EDUCATION   /   EXPERIENCE   /   INTERESTS</text>
+<text x="1170" y="43" fill="#E4B3C2" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="end" >APPLICATION SECURITY   /   FORENSICS   /   CTFS</text>
 <text x="30" y="106" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" letter-spacing="-2.4" text-anchor="start" >Hello, I’m Sachin.</text>
 <rect x="30" y="129" width="1140" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
 <path d="M30 130h1140" fill="none" stroke="#FFF5EF" stroke-width="2" stroke-linecap="round" class="trace" pathLength="100" opacity=".52"/>

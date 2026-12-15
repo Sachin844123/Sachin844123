@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="486" viewBox="0 0 1200 486" role="img" aria-labelledby="label">
-<title id="label">Education, internship, projects and interests</title>
+<title id="label">Cybersecurity interests, education and CTF team</title>
 <defs>
 <linearGradient id="paper" x1="0" y1="1" x2="1" y2="0">
 <stop stop-color="#180D16"/><stop offset=".49" stop-color="#30101F"/><stop offset="1" stop-color="#65122F"/></linearGradient>
@@ -22,34 +22,34 @@
 <circle cx="57" cy="60" r="6" fill="#F64076" /><circle cx="77" cy="60" r="6" fill="#B8345B" /><circle cx="97" cy="60" r="6" fill="#813551" /><text x="423.0" y="67" fill="#E4B3C2" font-family="Consolas,'Liberation Mono',monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" >sachin@portfolio  ~</text>
 <text x="52" y="121" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
 <text x="80" y="121" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >whoami</text>
-<text x="80" y="148" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Sachin Singh  ·  Web security &amp; CTFs</text>
+<text x="80" y="148" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Sachin Singh  ·  CTF player</text>
 <text x="52" y="184" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
 <text x="80" y="184" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat education.txt</text>
 <text x="80" y="211" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >B.Sc. IT  ·  K.V. Pendharkar College</text>
 <text x="52" y="247" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
-<text x="80" y="247" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat experience.txt</text>
-<text x="80" y="274" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Web developer intern  ·  Unified Mentor</text>
+<text x="80" y="247" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat focus.txt</text>
+<text x="80" y="274" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Web &amp; API security  ·  Digital forensics</text>
 <text x="52" y="310" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
-<text x="80" y="310" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat internship-dates.txt</text>
-<text x="80" y="337" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >October 2025 to January 2026</text>
+<text x="80" y="310" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat team.txt</text>
+<text x="80" y="337" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Mind Twister  ·  Capture the flag</text>
 <text x="52" y="373" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
-<text x="80" y="373" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >cat interests.txt</text>
-<text x="80" y="400" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Privacy, local search and real-time apps</text>
+<text x="80" y="373" fill="#FFF5EF" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start" >ls projects/</text>
+<text x="80" y="400" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start" >Incident timelines  ·  Traffic analysis</text>
 <text x="52" y="435" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="0" text-anchor="start" >$</text>
 <rect x="80" y="416" width="12" height="22" rx="1" fill="#FFF5EF" stroke="none" stroke-width="1.5" class="pulse"/>
 <rect x="837" y="32" width="331" height="128" rx="9" fill="url(#tile)" stroke="#B65D79" stroke-width="1.5" />
 <path d="M838 45v102" fill="none" stroke="#FFD0D9" stroke-width="3" stroke-linecap="round" />
-<text x="860" y="62" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >LANGUAGE</text>
-<text x="860" y="106" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >Python</text>
-<text x="860" y="137" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >FastAPI · SQLite</text>
+<text x="860" y="62" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >APPSEC</text>
+<text x="860" y="106" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >APIs</text>
+<text x="860" y="137" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >Access control</text>
 <rect x="837" y="179" width="331" height="128" rx="9" fill="url(#tile)" stroke="#B65D79" stroke-width="1.5" />
 <path d="M838 192v102" fill="none" stroke="#FFD0D9" stroke-width="3" stroke-linecap="round" />
-<text x="860" y="209" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >PRACTICE</text>
-<text x="860" y="253" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >CTFs</text>
-<text x="860" y="284" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >Mind Twister</text>
+<text x="860" y="209" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >FORENSICS</text>
+<text x="860" y="253" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >DFIR</text>
+<text x="860" y="284" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >Incident review</text>
 <rect x="837" y="326" width="331" height="128" rx="9" fill="url(#tile)" stroke="#B65D79" stroke-width="1.5" />
 <path d="M838 339v102" fill="none" stroke="#FFD0D9" stroke-width="3" stroke-linecap="round" />
-<text x="860" y="356" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >INTEREST</text>
-<text x="860" y="400" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >Privacy</text>
-<text x="860" y="431" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >Local-first apps</text>
+<text x="860" y="356" fill="#FFD0D9" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="1.4" text-anchor="start" >SCRIPTING</text>
+<text x="860" y="400" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" letter-spacing="-1.7" text-anchor="start" >Python</text>
+<text x="860" y="431" fill="#E4B3C2" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >Bash · SQL</text>
 </svg>
