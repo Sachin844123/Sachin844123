@@ -1,54 +1,64 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sachin844123/sachin844123/main/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sachin844123/sachin844123/main/light.svg">
-  <img alt="Sachin Singh" src="https://raw.githubusercontent.com/sachin844123/sachin844123/main/light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sachin-still.svg">
+  <img src="assets/sachin-hero.svg" width="100%" alt="Sachin Singh · Web security, CTFs and full-stack development · Dombivli, India">
+</picture>
+</p>
+
+I’m **Sachin**, a B.Sc. IT student at K.V. Pendharkar College. I study web security and compete in capture the flag (CTF) events. I’m especially interested in how little data an app needs to do its job.
+
+[Portfolio](https://sachins.runs-on.dev/) · [LinkedIn](https://www.linkedin.com/in/sachin-singh-5977b5306/) · [All repositories](https://github.com/Sachin844123?tab=repositories)
+
+## Selected projects
+
+### [ECHO](https://github.com/Sachin844123/Echo)
+
+When you remember the topic but forget the filename, ECHO can [find a document by meaning](https://github.com/Sachin844123/Echo#architecture) or exact words. It also searches images by appearance. Everything runs on your computer.
+
+`Python` `FastAPI` `SQLite` `React`
+
+### [ScamShield](https://github.com/Sachin844123/ScamShield)
+
+ScamShield helps people spot scams in messages that mix Hindi and English. It explains the warning signs and also supports Marathi, Bengali and Tamil.
+
+`Python` `FastAPI` `AWS Bedrock`
+
+### [SecureChat](https://github.com/Sachin844123/SecureChat)
+
+Two people can start a temporary chat with a shared link. Neither person needs an account, and the server doesn’t keep a permanent message history.
+
+`Node.js` `Express` `Socket.IO`
+
+## Competitions and credentials
+
+- **[Cyber Apocalypse CTF 2026](https://github.com/Sachin844123/Portfolio/blob/master/public/certificates/htb-cyber-apocalypse-2026.pdf)** · My team, Mind Twister, solved **19 challenges** and placed **811th out of 6,744 teams**.
+- **[Certified Cybersecurity Foundations (CORE)](https://github.com/Sachin844123/Portfolio/blob/master/public/certificates/Hackviser-CORE.pdf)** · Hackviser certification
+- **[CompTIA Security+ course](https://github.com/Sachin844123/Portfolio/blob/master/public/certificates/kodekloud-security-plus.pdf)** · KodeKloud course completion
+
+## Skills
+
+- **Security** · Web application security, cryptography, network security
+- **Languages** · Python, JavaScript, Bash, C++, Java
+- **Web** · React, Node.js, Express, FastAPI
+- **Data and infrastructure** · SQLite, PostgreSQL, MongoDB, AWS, Git
+
+## GitHub activity
+
+<p>
+  <img src="assets/contributions.svg" width="100%" alt="Dated snapshot of my public GitHub contribution calendar. Darker squares indicate less activity.">
+</p>
+
+<details>
+<summary>Watch the contribution snake</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sachin844123/Sachin844123/output/github-snake-dark.svg">
+  <img width="100%" alt="An animated snake follows my GitHub contributions" src="https://raw.githubusercontent.com/Sachin844123/Sachin844123/output/github-snake.svg">
 </picture>
 
-<div align="center">
-
-<img width="100%" src="https://streak-stats.demolab.com/?user=sachin844123&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats-delta-livid-45.vercel.app/api?username=sachin844123&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="stats" />
-<img width="49%" src="https://github-readme-stats-delta-livid-45.vercel.app/api/top-langs/?username=sachin844123&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="top langs" />
-
-</div>
-
-<div align="center">
+</details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sachin844123/sachin844123/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sachin844123/sachin844123/output/github-snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/sachin844123/sachin844123/output/github-snake.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-still.svg">
+  <img src="assets/footer.svg" width="100%" alt="">
 </picture>
-
-</div>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sachin-singh-5977b5306/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://instagram.com/__sachin__84">
-  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
-</a>
-&nbsp;&nbsp;
-<a href="https://x.com/Sachin_S_001">
-  <img src="https://img.shields.io/badge/X-0A101F?style=for-the-badge&logo=x&logoColor=22D3EE&labelColor=0A101F" alt="X" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:singhsachin7805@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.reddit.com/user/Mr_MorningStar_00/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button">
-  <img src="https://img.shields.io/badge/Reddit-0A101F?style=for-the-badge&logo=reddit&logoColor=FF4500&labelColor=0A101F" alt="Reddit" />
-</a>
-&nbsp;&nbsp;
-<a href="https://sachinfolio-m3c6qjm4.manus.space">
-  <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=F8FAFC&labelColor=0A101F" alt="Portfolio" />
-</a>
-
-</div>
