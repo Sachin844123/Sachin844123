@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="60" viewBox="0 0 232 60" role="img" aria-labelledby="label">
+<title id="label">Portfolio</title>
+<defs>
+<linearGradient id="button" x2=".95" y2=".25"><stop stop-color="#9A0D3F"/><stop offset="1" stop-color="#CE174C"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="232" height="60" rx="6" fill="url(#button)" stroke="none" stroke-width="1.5" />
+<rect x="0" y="0" width="59" height="60" rx="5" fill="#351023" stroke="none" stroke-width="1.5" />
+<g transform="translate(12 12) scale(1.49)" >
+<circle cx="12" cy="12" r="10" fill="none" stroke="#FFC1C8" opacity="1" stroke-width="1.5"/><path d="M2 12h20M12 2Q2 12 12 22Q22 12 12 2Z" fill="none" stroke="#FFF5EF" stroke-width="1.6" stroke-linecap="round" />
+</g>
+<text x="145" y="41" fill="#FFF5EF" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="0" text-anchor="middle" >Portfolio</text>
+</svg>

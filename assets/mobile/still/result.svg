@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="180" viewBox="0 0 660 180" role="img" aria-labelledby="label">
+<title id="label">Cyber Apocalypse 2026 team results</title>
+<defs>
+<linearGradient id="paper" x1="0" y1="1" x2="1" y2="0">
+<stop stop-color="#180D16"/><stop offset=".49" stop-color="#30101F"/><stop offset="1" stop-color="#65122F"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#FFB8AD"/><stop offset=".45" stop-color="#ED4578"/><stop offset="1" stop-color="#4B263F"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#FFF4DB"/><stop offset=".33" stop-color="#FF8D98" stop-opacity=".8"/><stop offset="1" stop-color="#FF587D" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="1" y="1" width="658" height="178" rx="16" fill="url(#paper)" stroke="none" stroke-width="1.5" />
+<rect x="25" y="19" width="610" height="2" rx="1" fill="url(#line)" stroke="none" stroke-width="1.5" />
+
+<g transform="" class="pulse">
+<circle cx="201" cy="20" r="11" fill="url(#light)" /><circle cx="201" cy="20" r="3.5" fill="#FFF5EF" /></g>
+<circle cx="27" cy="20" r="11" fill="url(#light)" /><circle cx="27" cy="20" r="3.5" fill="#FFF5EF" /><text x="27" y="62" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="1.4" text-anchor="start" >TEAM RANK</text>
+<text x="27" y="116" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" letter-spacing="-1.6" text-anchor="start" >811</text>
+<text x="27" y="149" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >overall</text>
+<circle cx="183" cy="20" r="11" fill="url(#light)" /><circle cx="183" cy="20" r="3.5" fill="#FFF5EF" /><text x="183" y="62" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="1.4" text-anchor="start" >TEAMS</text>
+<text x="183" y="116" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" letter-spacing="-1.6" text-anchor="start" >6,744</text>
+<text x="183" y="149" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >competing</text>
+<circle cx="339" cy="20" r="11" fill="url(#light)" /><circle cx="339" cy="20" r="3.5" fill="#FFF5EF" /><text x="339" y="62" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="1.4" text-anchor="start" >SOLVES</text>
+<text x="339" y="116" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" letter-spacing="-1.6" text-anchor="start" >19 / 136</text>
+<text x="339" y="149" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >challenges</text>
+<circle cx="495" cy="20" r="11" fill="url(#light)" /><circle cx="495" cy="20" r="3.5" fill="#FFF5EF" /><text x="495" y="62" fill="#FF9AB2" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="1.4" text-anchor="start" >SCORE</text>
+<text x="495" y="116" fill="#FFF5EF" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" letter-spacing="-1.6" text-anchor="start" >16,775</text>
+<text x="495" y="149" fill="#FFD0D9" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start" >team points</text>
+</svg>
