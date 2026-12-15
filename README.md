@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile/sachin-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/sachin-still.svg"><source media="(max-width: 680px)" srcset="assets/mobile/sachin-hero.svg"><img width="100%" src="assets/sachin-hero.svg" alt="Sachin Singh. Web security, full-stack development and CTFs. B.Sc. IT, K.V. Pendharkar College. Dombivli, India."></picture>
+<a href="https://sachins.runs-on.dev/#about"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile/sachin-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/sachin-still.svg"><source media="(max-width: 680px)" srcset="assets/mobile/sachin-hero.svg"><img width="100%" src="assets/sachin-hero.svg" alt="Sachin Singh. Web security, full-stack development and CTFs. B.Sc. IT, K.V. Pendharkar College. Dombivli, India. Open my interactive portrait on the portfolio."></picture></a>
 </p>
 
 <p align="center">
