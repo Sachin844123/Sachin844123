@@ -51,6 +51,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/Sachin844123/Echo"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile/still/project-5.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/project-5.svg"><source media="(max-width: 680px)" srcset="assets/mobile/project-5.svg"><img width="100%" src="assets/project-5.svg" alt="ECHO. Find documents by describing what you remember. Files and search queries stay on your device. Built with Python, FastAPI, SQLite, React. View repository."></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile/still/heading-4.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/heading-4.svg"><source media="(max-width: 680px)" srcset="assets/mobile/heading-4.svg"><img width="100%" src="assets/heading-4.svg" alt="4. Toolkit — Skills &amp; tools."></picture>
 </p>
 
